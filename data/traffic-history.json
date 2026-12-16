@@ -3988,7 +3988,7 @@
    }
   }
  ],
- "updated_at": "2026-12-16T00:52:08Z",
+ "updated_at": "2026-12-16T15:43:59Z",
  "days": [
   {
    "date": "2026-06-28",
@@ -30361,20 +30361,6 @@
       "inp_p75_ms": 0,
       "cls_p75": 0.033,
       "samples": 100
-     }
-    },
-    "gocheckmystorm.com": {
-     "overall": {
-      "lcp_p75_ms": 1696,
-      "inp_p75_ms": 0,
-      "cls_p75": 0.002,
-      "samples": 20
-     },
-     "desktop": {
-      "lcp_p75_ms": 1696,
-      "inp_p75_ms": 0,
-      "cls_p75": 0.002,
-      "samples": 20
      }
     },
     "gocheckmycrypto.com": {
@@ -106700,12 +106686,12 @@
        "visits": 20
       },
       {
-       "path": "/articles/pet-wellness-plan-vs-pet-insurance.html",
+       "path": "/articles/dog-food-processing-explained.html",
        "pageviews": 10,
        "visits": 10
       },
       {
-       "path": "/articles/dog-food-processing-explained.html",
+       "path": "/articles/pet-wellness-plan-vs-pet-insurance.html",
        "pageviews": 10,
        "visits": 10
       },
@@ -106765,12 +106751,12 @@
        "visits": 10
       },
       {
-       "path": "/insurance-checkup.html",
+       "path": "/pet-insurance-cancer.html",
        "pageviews": 10,
        "visits": 10
       },
       {
-       "path": "/pet-insurance-cancer.html",
+       "path": "/insurance-checkup.html",
        "pageviews": 10,
        "visits": 10
       },
@@ -106969,12 +106955,12 @@
        "visits": 10
       },
       {
-       "path": "/costs/california",
+       "path": "/costs/arizona",
        "pageviews": 10,
        "visits": 10
       },
       {
-       "path": "/costs/arizona",
+       "path": "/costs/california",
        "pageviews": 10,
        "visits": 10
       },
@@ -106989,7 +106975,7 @@
        "visits": 10
       },
       {
-       "path": "/costs/wyoming",
+       "path": "/guides/signs-parent-cant-live-alone",
        "pageviews": 10,
        "visits": 10
       },
@@ -107093,40 +107079,6 @@
       },
       {
        "path": "/assessment.html",
-       "pageviews": 10,
-       "visits": 10
-      }
-     ],
-     "tool_reach_pct": 100
-    },
-    "gocheckmystorm.com": {
-     "channels": {
-      "direct": 30
-     },
-     "referers": [],
-     "countries": [
-      {
-       "country": "US",
-       "visits": 20
-      },
-      {
-       "country": "CN",
-       "visits": 10
-      }
-     ],
-     "paths": [
-      {
-       "path": "/flood-history.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/storm-center.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/radar.html",
        "pageviews": 10,
        "visits": 10
       }
@@ -107281,7 +107233,12 @@
        "visits": 10
       },
       {
-       "path": "/articles/evening-brief-2026-11-12",
+       "path": "/articles/revolut-breach-exposed-customer-data-including-crypto-transaction-histories",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/ethereum-and-base-abandon-shared-wallet-standard-creating-multi-chain-incompatibility",
        "pageviews": 10,
        "visits": 10
       },
@@ -107291,12 +107248,7 @@
        "visits": 10
       },
       {
-       "path": "/articles/revolut-breach-exposed-customer-data-including-crypto-transaction-histories",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/articles/ethereum-and-base-abandon-shared-wallet-standard-creating-multi-chain-incompatibility",
+       "path": "/articles/evening-brief-2026-11-12",
        "pageviews": 10,
        "visits": 10
       },
@@ -107650,7 +107602,7 @@
        "visits": 10
       },
       {
-       "path": "/coverage/russia-ukraine-war",
+       "path": "/articles/michigan-democratic-senate-nominee-apologizes-for-march-synagogue-attack-statement",
        "pageviews": 10,
        "visits": 10
       },
@@ -107660,7 +107612,7 @@
        "visits": 10
       },
       {
-       "path": "/articles/michigan-democratic-senate-nominee-apologizes-for-march-synagogue-attack-statement",
+       "path": "/coverage/russia-ukraine-war",
        "pageviews": 10,
        "visits": 10
       },
@@ -107705,12 +107657,12 @@
        "visits": 10
       },
       {
-       "path": "/articles/crowley-defeats-hong-in-wisconsin-democratic-gubernatorial-primary",
+       "path": "/articles/death-toll-from-nepal-tibet-border-floods-exceeds-1-000-thousands-still-missing",
        "pageviews": 10,
        "visits": 10
       },
       {
-       "path": "/articles/death-toll-from-nepal-tibet-border-floods-exceeds-1-000-thousands-still-missing",
+       "path": "/articles/crowley-defeats-hong-in-wisconsin-democratic-gubernatorial-primary",
        "pageviews": 10,
        "visits": 10
       }
