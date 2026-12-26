@@ -1,6 +1,4 @@
 {
- "generated_at": "2026-12-25T11:53:25Z",
- "alerts": [
-  "gocheckmymortgage.com: real-user LCP p75 is 4100ms, past the poor threshold (4000ms)."
- ]
+ "generated_at": "2026-12-26T11:23:28Z",
+ "alerts": []
 }
