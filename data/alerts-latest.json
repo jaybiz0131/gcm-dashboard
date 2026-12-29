@@ -1,6 +1,4 @@
 {
- "generated_at": "2026-12-28T13:50:02Z",
- "alerts": [
-  "gocheckmycrypto.com: real-user LCP p75 is 4112ms, past the poor threshold (4000ms)."
- ]
+ "generated_at": "2026-12-29T13:14:13Z",
+ "alerts": []
 }
