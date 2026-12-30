@@ -4347,7 +4347,7 @@
    }
   }
  ],
- "updated_at": "2026-12-29T13:14:13Z",
+ "updated_at": "2026-12-30T12:27:52Z",
  "days": [
   {
    "date": "2026-06-28",
@@ -14736,9 +14736,9 @@
      "desktop_visits": 0
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
-     "mobile_visits": 0,
+     "visits": 10,
+     "pageviews": 10,
+     "mobile_visits": 10,
      "desktop_visits": 0
     },
     "gocheckmynews.com": {
@@ -14801,10 +14801,10 @@
      "desktop_visits": 10
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 50,
+     "pageviews": 50,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 50
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -14866,10 +14866,10 @@
      "desktop_visits": 0
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
-     "mobile_visits": 0,
-     "desktop_visits": 0
+     "visits": 50,
+     "pageviews": 50,
+     "mobile_visits": 40,
+     "desktop_visits": 10
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -14931,10 +14931,10 @@
      "desktop_visits": 0
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 10,
+     "pageviews": 10,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 10
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -14984,10 +14984,10 @@
      "desktop_visits": 0
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 10,
+     "pageviews": 10,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 10
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15061,10 +15061,10 @@
      "desktop_visits": 60
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 10,
+     "pageviews": 10,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 10
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15126,10 +15126,10 @@
      "desktop_visits": 30
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 10,
+     "pageviews": 10,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 10
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15256,10 +15256,10 @@
      "desktop_visits": 40
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 20,
+     "pageviews": 20,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 20
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15321,10 +15321,10 @@
      "desktop_visits": 50
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
-     "mobile_visits": 0,
-     "desktop_visits": 0
+     "visits": 40,
+     "pageviews": 40,
+     "mobile_visits": 20,
+     "desktop_visits": 20
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15386,9 +15386,9 @@
      "desktop_visits": 30
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
-     "mobile_visits": 0,
+     "visits": 10,
+     "pageviews": 10,
+     "mobile_visits": 10,
      "desktop_visits": 0
     },
     "gocheckmynews.com": {
@@ -15451,10 +15451,10 @@
      "desktop_visits": 10
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 20,
+     "pageviews": 20,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 10
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15516,10 +15516,10 @@
      "desktop_visits": 30
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
-     "mobile_visits": 0,
-     "desktop_visits": 0
+     "visits": 20,
+     "pageviews": 20,
+     "mobile_visits": 10,
+     "desktop_visits": 10
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15646,10 +15646,10 @@
      "desktop_visits": 10
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 20,
+     "pageviews": 20,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 20
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15711,10 +15711,10 @@
      "desktop_visits": 0
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 30,
+     "pageviews": 30,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 30
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15776,10 +15776,10 @@
      "desktop_visits": 10
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
-     "mobile_visits": 0,
-     "desktop_visits": 0
+     "visits": 200,
+     "pageviews": 210,
+     "mobile_visits": 30,
+     "desktop_visits": 170
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15841,10 +15841,10 @@
      "desktop_visits": 20
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 30,
+     "pageviews": 30,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 30
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15906,10 +15906,10 @@
      "desktop_visits": 0
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 20,
+     "pageviews": 20,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 20
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -15959,10 +15959,10 @@
      "desktop_visits": 0
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 10,
+     "pageviews": 10,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 10
     },
     "gocheckmyparents.com": {
      "visits": 0,
@@ -16036,10 +16036,10 @@
      "desktop_visits": 20
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 20,
+     "pageviews": 20,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 20
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -16101,10 +16101,10 @@
      "desktop_visits": 10
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
+     "visits": 10,
+     "pageviews": 10,
      "mobile_visits": 0,
-     "desktop_visits": 0
+     "desktop_visits": 10
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -16166,10 +16166,10 @@
      "desktop_visits": 30
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
-     "mobile_visits": 0,
-     "desktop_visits": 0
+     "visits": 80,
+     "pageviews": 80,
+     "mobile_visits": 30,
+     "desktop_visits": 50
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -16225,10 +16225,10 @@
      "desktop_visits": 20
     },
     "gocheckmysports.com": {
-     "visits": 0,
-     "pageviews": 0,
-     "mobile_visits": 0,
-     "desktop_visits": 0
+     "visits": 80,
+     "pageviews": 90,
+     "mobile_visits": 20,
+     "desktop_visits": 60
     },
     "gocheckmynews.com": {
      "visits": 0,
@@ -16284,185 +16284,68 @@
      "desktop_visits": 40
     },
     "gocheckmysports.com": {
+     "visits": 10,
+     "pageviews": 10,
+     "mobile_visits": 0,
+     "desktop_visits": 10
+    }
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "sites": {
+    "gocheckmy.com": {
+     "visits": 10,
+     "pageviews": 10,
+     "mobile_visits": 10,
+     "desktop_visits": 0
+    },
+    "gocheckmyhome.com": {
+     "visits": 20,
+     "pageviews": 20,
+     "mobile_visits": 20,
+     "desktop_visits": 0
+    },
+    "gocheckmypet.com": {
+     "visits": 20,
+     "pageviews": 20,
+     "mobile_visits": 0,
+     "desktop_visits": 20
+    },
+    "gocheckmymortgage.com": {
      "visits": 0,
      "pageviews": 0,
      "mobile_visits": 0,
      "desktop_visits": 0
+    },
+    "gocheckmyparents.com": {
+     "visits": 0,
+     "pageviews": 0,
+     "mobile_visits": 0,
+     "desktop_visits": 0
+    },
+    "gocheckmyestate.com": {
+     "visits": 0,
+     "pageviews": 0,
+     "mobile_visits": 0,
+     "desktop_visits": 0
+    },
+    "gocheckmycrypto.com": {
+     "visits": 20,
+     "pageviews": 20,
+     "mobile_visits": 0,
+     "desktop_visits": 20
+    },
+    "gocheckmysports.com": {
+     "visits": 40,
+     "pageviews": 50,
+     "mobile_visits": 10,
+     "desktop_visits": 30
     }
    }
   }
  ],
  "vitals": [
-  {
-   "date": "2026-09-28",
-   "window_days": 28,
-   "sites": {
-    "gocheckmy.com": {
-     "overall": {
-      "lcp_p75_ms": 996,
-      "inp_p75_ms": 0,
-      "cls_p75": 0.008,
-      "samples": 20
-     },
-     "desktop": {
-      "lcp_p75_ms": 996,
-      "inp_p75_ms": 0,
-      "cls_p75": 0.008,
-      "samples": 20
-     }
-    },
-    "gocheckmyhome.com": {
-     "overall": {
-      "lcp_p75_ms": 1320,
-      "inp_p75_ms": 0,
-      "cls_p75": 0,
-      "samples": 80
-     },
-     "desktop": {
-      "lcp_p75_ms": 1320,
-      "inp_p75_ms": 0,
-      "cls_p75": 0,
-      "samples": 80
-     }
-    },
-    "gocheckmypet.com": {
-     "overall": {
-      "lcp_p75_ms": 2452,
-      "inp_p75_ms": 0,
-      "cls_p75": 0.001,
-      "samples": 150
-     },
-     "desktop": {
-      "lcp_p75_ms": 2452,
-      "inp_p75_ms": 0,
-      "cls_p75": 0,
-      "samples": 130
-     },
-     "mobile": {
-      "lcp_p75_ms": 1424,
-      "inp_p75_ms": 0,
-      "cls_p75": 0.013,
-      "samples": 20
-     }
-    },
-    "gocheckmymortgage.com": {
-     "overall": {
-      "lcp_p75_ms": 260,
-      "inp_p75_ms": 0,
-      "cls_p75": -1,
-      "samples": 10
-     },
-     "mobile": {
-      "lcp_p75_ms": 260,
-      "inp_p75_ms": 0,
-      "cls_p75": -1,
-      "samples": 10
-     }
-    },
-    "gocheckmyparents.com": {
-     "overall": {
-      "lcp_p75_ms": 520,
-      "inp_p75_ms": 24,
-      "cls_p75": 0.02,
-      "samples": 310
-     },
-     "desktop": {
-      "lcp_p75_ms": 136,
-      "inp_p75_ms": 0,
-      "cls_p75": 0.005,
-      "samples": 500
-     }
-    },
-    "gocheckmyestate.com": {
-     "overall": {
-      "lcp_p75_ms": 2412,
-      "inp_p75_ms": 72,
-      "cls_p75": 0.005,
-      "samples": 60
-     },
-     "desktop": {
-      "lcp_p75_ms": 3880,
-      "inp_p75_ms": 72,
-      "cls_p75": 0.005,
-      "samples": 40
-     },
-     "mobile": {
-      "lcp_p75_ms": 1322,
-      "inp_p75_ms": 0,
-      "cls_p75": -1,
-      "samples": 20
-     }
-    },
-    "gocheckmystorm.com": {
-     "overall": {
-      "lcp_p75_ms": 624,
-      "inp_p75_ms": 16,
-      "cls_p75": 0.001,
-      "samples": 80
-     },
-     "desktop": {
-      "lcp_p75_ms": 624,
-      "inp_p75_ms": 16,
-      "cls_p75": 0.001,
-      "samples": 80
-     }
-    },
-    "gocheckmycrypto.com": {
-     "overall": {
-      "lcp_p75_ms": 1073,
-      "inp_p75_ms": 0,
-      "cls_p75": 0.012,
-      "samples": 270
-     },
-     "desktop": {
-      "lcp_p75_ms": 792,
-      "inp_p75_ms": 0,
-      "cls_p75": 0.009,
-      "samples": 180
-     },
-     "mobile": {
-      "lcp_p75_ms": 1073,
-      "inp_p75_ms": 0,
-      "cls_p75": 0.029,
-      "samples": 90
-     }
-    },
-    "gocheckmysports.com": {
-     "overall": {
-      "lcp_p75_ms": 980,
-      "inp_p75_ms": 88,
-      "cls_p75": 0.276,
-      "samples": 430
-     },
-     "desktop": {
-      "lcp_p75_ms": 980,
-      "inp_p75_ms": 88,
-      "cls_p75": 0.276,
-      "samples": 370
-     },
-     "mobile": {
-      "lcp_p75_ms": 712,
-      "inp_p75_ms": 0,
-      "cls_p75": -1,
-      "samples": 60
-     }
-    },
-    "gocheckmynews.com": {
-     "overall": {
-      "lcp_p75_ms": 1356,
-      "inp_p75_ms": 56,
-      "cls_p75": 0.016,
-      "samples": 260
-     },
-     "desktop": {
-      "lcp_p75_ms": 1356,
-      "inp_p75_ms": 56,
-      "cls_p75": 0.016,
-      "samples": 260
-     }
-    }
-   }
-  },
   {
    "date": "2026-09-29",
    "window_days": 28,
@@ -31626,6 +31509,160 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-29",
+   "window_days": 28,
+   "sites": {
+    "gocheckmy.com": {
+     "overall": {
+      "lcp_p75_ms": 248,
+      "inp_p75_ms": 0,
+      "cls_p75": 0,
+      "samples": 10
+     },
+     "desktop": {
+      "lcp_p75_ms": 248,
+      "inp_p75_ms": 0,
+      "cls_p75": 0,
+      "samples": 10
+     }
+    },
+    "gocheckmyhome.com": {
+     "overall": {
+      "lcp_p75_ms": 540,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.139,
+      "samples": 80
+     },
+     "desktop": {
+      "lcp_p75_ms": 540,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.139,
+      "samples": 60
+     },
+     "mobile": {
+      "lcp_p75_ms": 541,
+      "inp_p75_ms": 0,
+      "cls_p75": -1,
+      "samples": 20
+     }
+    },
+    "gocheckmypet.com": {
+     "overall": {
+      "lcp_p75_ms": 2632,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.005,
+      "samples": 120
+     },
+     "desktop": {
+      "lcp_p75_ms": 2632,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.005,
+      "samples": 90
+     },
+     "mobile": {
+      "lcp_p75_ms": 484,
+      "inp_p75_ms": 0,
+      "cls_p75": -1,
+      "samples": 30
+     }
+    },
+    "gocheckmymortgage.com": {
+     "overall": {
+      "lcp_p75_ms": 832,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.042,
+      "samples": 40
+     },
+     "desktop": {
+      "lcp_p75_ms": 4100,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.042,
+      "samples": 30
+     },
+     "mobile": {
+      "lcp_p75_ms": 816,
+      "inp_p75_ms": 0,
+      "cls_p75": -1,
+      "samples": 10
+     }
+    },
+    "gocheckmyparents.com": {
+     "overall": {
+      "lcp_p75_ms": 1971,
+      "inp_p75_ms": 48,
+      "cls_p75": 0.022,
+      "samples": 130
+     },
+     "desktop": {
+      "lcp_p75_ms": 1628,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.022,
+      "samples": 120
+     }
+    },
+    "gocheckmyestate.com": {
+     "overall": {
+      "lcp_p75_ms": 1432,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.012,
+      "samples": 100
+     },
+     "desktop": {
+      "lcp_p75_ms": 1432,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.012,
+      "samples": 90
+     },
+     "mobile": {
+      "lcp_p75_ms": 0,
+      "inp_p75_ms": 0,
+      "cls_p75": -1,
+      "samples": 10
+     }
+    },
+    "gocheckmycrypto.com": {
+     "overall": {
+      "lcp_p75_ms": 4112,
+      "inp_p75_ms": 24,
+      "cls_p75": 0.002,
+      "samples": 60
+     },
+     "desktop": {
+      "lcp_p75_ms": 4504,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.002,
+      "samples": 20
+     },
+     "mobile": {
+      "lcp_p75_ms": 175,
+      "inp_p75_ms": 24,
+      "cls_p75": -1,
+      "samples": 40
+     }
+    },
+    "gocheckmysports.com": {
+     "overall": {
+      "lcp_p75_ms": 1015,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.001,
+      "samples": 350
+     },
+     "desktop": {
+      "lcp_p75_ms": 1040,
+      "inp_p75_ms": 0,
+      "cls_p75": 0.001,
+      "samples": 240
+     },
+     "mobile": {
+      "lcp_p75_ms": 957,
+      "inp_p75_ms": 0,
+      "cls_p75": -1,
+      "samples": 110
+     }
+    }
+   }
   }
  ],
  "lab": [
@@ -33356,656 +33393,6 @@
   }
  ],
  "sources": [
-  {
-   "date": "2026-09-28",
-   "window_days": 28,
-   "sites": {
-    "gocheckmy.com": {
-     "channels": {
-      "direct": 70,
-      "family": 10
-     },
-     "referers": [],
-     "countries": [
-      {
-       "country": "US",
-       "visits": 40
-      },
-      {
-       "country": "FR",
-       "visits": 20
-      },
-      {
-       "country": "DE",
-       "visits": 10
-      },
-      {
-       "country": "IE",
-       "visits": 10
-      }
-     ],
-     "paths": [
-      {
-       "path": "/",
-       "pageviews": 70,
-       "visits": 70
-      },
-      {
-       "path": "/contact.html",
-       "pageviews": 10,
-       "visits": 10
-      }
-     ],
-     "tool_reach_pct": 12
-    },
-    "gocheckmyhome.com": {
-     "channels": {
-      "direct": 60
-     },
-     "referers": [],
-     "countries": [
-      {
-       "country": "US",
-       "visits": 40
-      },
-      {
-       "country": "CN",
-       "visits": 20
-      }
-     ],
-     "paths": [
-      {
-       "path": "/",
-       "pageviews": 40,
-       "visits": 40
-      },
-      {
-       "path": "/guides.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/guides/environmental-checks-for-a-home.html",
-       "pageviews": 10,
-       "visits": 10
-      }
-     ],
-     "tool_reach_pct": 33
-    },
-    "gocheckmypet.com": {
-     "channels": {
-      "direct": 180,
-      "search": 10,
-      "family": 0
-     },
-     "referers": [
-      {
-       "host": "duckduckgo.com",
-       "visits": 10
-      }
-     ],
-     "countries": [
-      {
-       "country": "US",
-       "visits": 170
-      },
-      {
-       "country": "TH",
-       "visits": 10
-      },
-      {
-       "country": "IN",
-       "visits": 10
-      }
-     ],
-     "paths": [
-      {
-       "path": "/articles/sudden-limping-dogs-goes-away.html",
-       "pageviews": 40,
-       "visits": 40
-      },
-      {
-       "path": "/",
-       "pageviews": 40,
-       "visits": 40
-      },
-      {
-       "path": "/care-plan.html",
-       "pageviews": 30,
-       "visits": 20
-      },
-      {
-       "path": "/articles/",
-       "pageviews": 20,
-       "visits": 20
-      },
-      {
-       "path": "/articles/why-dogs-stomach-gurgles-loudly.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/articles/pale-gums-in-dogs-what-it-means.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/picks/joint.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/pet-insurance-labradors.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/pet-insurance-cancer.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/pet-insurance-golden-retrievers.html",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/compare.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/articles/dog-panting-heavily-at-night.html",
-       "pageviews": 10,
-       "visits": 10
-      }
-     ],
-     "tool_reach_pct": 81
-    },
-    "gocheckmymortgage.com": {
-     "channels": {
-      "direct": 20,
-      "search": 10
-     },
-     "referers": [
-      {
-       "host": "google.com",
-       "visits": 10
-      }
-     ],
-     "countries": [
-      {
-       "country": "DE",
-       "visits": 10
-      },
-      {
-       "country": "US",
-       "visits": 10
-      },
-      {
-       "country": "PL",
-       "visits": 10
-      }
-     ],
-     "paths": [
-      {
-       "path": "/articles/broker-price-opinion-pmi-removal",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/lender-check",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/disclosure",
-       "pageviews": 10,
-       "visits": 10
-      }
-     ],
-     "tool_reach_pct": 100
-    },
-    "gocheckmyparents.com": {
-     "channels": {
-      "direct": 210,
-      "search": 20,
-      "family": 0
-     },
-     "referers": [
-      {
-       "host": "google.com",
-       "visits": 20
-      }
-     ],
-     "countries": [
-      {
-       "country": "US",
-       "visits": 200
-      },
-      {
-       "country": "DE",
-       "visits": 10
-      },
-      {
-       "country": "FI",
-       "visits": 10
-      },
-      {
-       "country": "GB",
-       "visits": 10
-      }
-     ],
-     "paths": [
-      {
-       "path": "/",
-       "pageviews": 110,
-       "visits": 80
-      },
-      {
-       "path": "/assessment.html",
-       "pageviews": 100,
-       "visits": 10
-      },
-      {
-       "path": "/facility-checker.html",
-       "pageviews": 40,
-       "visits": 20
-      },
-      {
-       "path": "/hospital-lookup.html",
-       "pageviews": 30,
-       "visits": 30
-      },
-      {
-       "path": "/guides/the-first-talk.html",
-       "pageviews": 20,
-       "visits": 10
-      },
-      {
-       "path": "/costs/maryland.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/guides/how-to-check-an-assisted-living-facility.html",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/costs/alabama.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/costs/tennessee.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/glossary.html",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/costs/ohio.html",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/provider-check.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/guides/the-car-keys-talk.html",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/guides/va-benefits-senior-care.html",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/home-care-checker.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/guides/documents-first-doctor-visit-memory-concerns.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/tour-checklist.html",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/costs/",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/affordability.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/downloads/tour-checklist-printable.html",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/guides/the-memory-evaluation-talk.html",
-       "pageviews": 10,
-       "visits": 0
-      }
-     ],
-     "tool_reach_pct": 76
-    },
-    "gocheckmyestate.com": {
-     "channels": {
-      "direct": 50,
-      "search": 30,
-      "family": 0
-     },
-     "referers": [
-      {
-       "host": "bing.com",
-       "visits": 20
-      },
-      {
-       "host": "search.yahoo.com",
-       "visits": 10
-      }
-     ],
-     "countries": [
-      {
-       "country": "US",
-       "visits": 70
-      },
-      {
-       "country": "CA",
-       "visits": 10
-      }
-     ],
-     "paths": [
-      {
-       "path": "/",
-       "pageviews": 30,
-       "visits": 30
-      },
-      {
-       "path": "/guides/is-a-handwritten-will-legally-valid.html",
-       "pageviews": 20,
-       "visits": 10
-      },
-      {
-       "path": "/guides/life-insurance-beneficiary-disputes-tennessee.html",
-       "pageviews": 20,
-       "visits": 20
-      },
-      {
-       "path": "/charity-check.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/guides/safe-deposit-box-or-home-estate-documents.html",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/guides/what-happens-without-a-will.html",
-       "pageviews": 10,
-       "visits": 10
-      }
-     ],
-     "tool_reach_pct": 70
-    },
-    "gocheckmystorm.com": {
-     "channels": {
-      "direct": 40,
-      "search": 30
-     },
-     "referers": [
-      {
-       "host": "bing.com",
-       "visits": 30
-      }
-     ],
-     "countries": [
-      {
-       "country": "US",
-       "visits": 60
-      },
-      {
-       "country": "UA",
-       "visits": 10
-      }
-     ],
-     "paths": [
-      {
-       "path": "/storm-center.html",
-       "pageviews": 20,
-       "visits": 20
-      },
-      {
-       "path": "/",
-       "pageviews": 20,
-       "visits": 20
-      },
-      {
-       "path": "/guides/hurricane-deductible-explained",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/guides/generator-size-refrigerator-window-ac.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/netlify/functions/air-quality.js",
-       "pageviews": 10,
-       "visits": 10
-      }
-     ],
-     "tool_reach_pct": 71
-    },
-    "gocheckmycrypto.com": {
-     "channels": {
-      "direct": 240,
-      "family": 0
-     },
-     "referers": [],
-     "countries": [
-      {
-       "country": "US",
-       "visits": 120
-      },
-      {
-       "country": "CN",
-       "visits": 100
-      },
-      {
-       "country": "FR",
-       "visits": 20
-      }
-     ],
-     "paths": [
-      {
-       "path": "/",
-       "pageviews": 120,
-       "visits": 120
-      },
-      {
-       "path": "/pulse",
-       "pageviews": 70,
-       "visits": 10
-      },
-      {
-       "path": "/news",
-       "pageviews": 20,
-       "visits": 0
-      },
-      {
-       "path": "/articles/new-xrp-ledger-amendments-target-530-million-in-tokenized-wall-street-assets",
-       "pageviews": 20,
-       "visits": 0
-      },
-      {
-       "path": "/articles/japan-listed-remixpoint-liquidates-all-altcoin-holdings-consolidates-portfolio-to-bitcoin-only-strategy",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/chartmaster",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/articles/mica-compliance-deadline-sparked-a-surge-in-regulator-impersonation-scams-across-the-eu",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/articles/evening-brief-2026-09-09",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/articles/morning-brief-2026-07-15",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/chart-master.html",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/articles/india-plans-first-tokenized-bonds-using-wholesale-cbdc",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/learn/whale-flows",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/pulse/prices",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/bottom-line",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/articles/kyrgyzstan-approves-crypto-framework-liquidates-kgst-issuer-on-september-5",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/articles/binance-user-data-provided-to-russian-authorities-led-to-arrest-of-opposition-linked-donor",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/articles/revolut-openreserve-win-occ-nod-for-national-bank-charters-with-crypto-plans",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/learn/stablecoin-dry-powder",
-       "pageviews": 10,
-       "visits": 10
-      }
-     ],
-     "tool_reach_pct": 68
-    },
-    "gocheckmysports.com": {
-     "channels": {
-      "direct": 370,
-      "family": 0
-     },
-     "referers": [],
-     "countries": [
-      {
-       "country": "US",
-       "visits": 360
-      },
-      {
-       "country": "CA",
-       "visits": 10
-      }
-     ],
-     "paths": [
-      {
-       "path": "/",
-       "pageviews": 370,
-       "visits": 330
-      },
-      {
-       "path": "/scores",
-       "pageviews": 60,
-       "visits": 0
-      },
-      {
-       "path": "/fantasy/inactives",
-       "pageviews": 10,
-       "visits": 0
-      },
-      {
-       "path": "/articles/nwsl-strikes-deal-with-roku-for-sunday-night-matches-after-victory-departure",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/sections/college-basketball",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/articles/bbc-ending-ski-sunday-after-nearly-50-years-on-air",
-       "pageviews": 10,
-       "visits": 10
-      },
-      {
-       "path": "/articles/connor-hellebuyck-publicly-requests-trade-from-winnipeg-jets",
-       "pageviews": 10,
-       "visits": 10
-      }
-     ],
-     "tool_reach_pct": 23
-    },
-    "gocheckmynews.com": {
-     "channels": {
-      "direct": 200
-     },
-     "referers": [],
-     "countries": [
-      {
-       "country": "US",
-       "visits": 200
-      }
-     ],
-     "paths": [
-      {
-       "path": "/",
-       "pageviews": 200,
-       "visits": 200
-      }
-     ],
-     "tool_reach_pct": 0
-    }
-   }
-  },
   {
    "date": "2026-09-29",
    "window_days": 28,
@@ -115858,6 +115245,993 @@
      ],
      "paths": [],
      "tool_reach_pct": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "window_days": 28,
+   "sites": {
+    "gocheckmy.com": {
+     "channels": {
+      "direct": 290,
+      "family": 10
+     },
+     "referers": [],
+     "countries": [
+      {
+       "country": "CN",
+       "visits": 190
+      },
+      {
+       "country": "SG",
+       "visits": 50
+      },
+      {
+       "country": "MY",
+       "visits": 30
+      },
+      {
+       "country": "US",
+       "visits": 20
+      },
+      {
+       "country": "FR",
+       "visits": 10
+      }
+     ],
+     "paths": [
+      {
+       "path": "/",
+       "pageviews": 250,
+       "visits": 250
+      },
+      {
+       "path": "/index.html",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/approach.html",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/how-we-make-money.html",
+       "pageviews": 10,
+       "visits": 10
+      }
+     ],
+     "tool_reach_pct": 10
+    },
+    "gocheckmyhome.com": {
+     "channels": {
+      "direct": 190,
+      "search": 10,
+      "family": 0
+     },
+     "referers": [
+      {
+       "host": "search.yahoo.com",
+       "visits": 10
+      }
+     ],
+     "countries": [
+      {
+       "country": "CN",
+       "visits": 100
+      },
+      {
+       "country": "US",
+       "visits": 80
+      },
+      {
+       "country": "SG",
+       "visits": 10
+      },
+      {
+       "country": "HK",
+       "visits": 10
+      }
+     ],
+     "paths": [
+      {
+       "path": "/",
+       "pageviews": 40,
+       "visits": 40
+      },
+      {
+       "path": "/guides",
+       "pageviews": 30,
+       "visits": 30
+      },
+      {
+       "path": "/guides/why-home-value-estimates-disagree",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/water-check",
+       "pageviews": 20,
+       "visits": 10
+      },
+      {
+       "path": "/pmi",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/estimate-home-appreciation-sell-vs-rent",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/environment-check",
+       "pageviews": 10,
+       "visits": 0
+      },
+      {
+       "path": "/guides/does-checking-home-value-online-affect-property-taxes",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/capital-gains-tax-exclusion-selling-primary-home",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/how-we-make-money",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/sell-or-rent",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/rent-house-relocating-for-new-job",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/environmental-checks-for-a-home",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/report",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/insurance/hurricane-deductible",
+       "pageviews": 10,
+       "visits": 10
+      }
+     ],
+     "tool_reach_pct": 82
+    },
+    "gocheckmypet.com": {
+     "channels": {
+      "direct": 450,
+      "family": 0
+     },
+     "referers": [],
+     "countries": [
+      {
+       "country": "US",
+       "visits": 120
+      },
+      {
+       "country": "CN",
+       "visits": 100
+      },
+      {
+       "country": "SG",
+       "visits": 80
+      },
+      {
+       "country": "JP",
+       "visits": 30
+      },
+      {
+       "country": "GB",
+       "visits": 20
+      },
+      {
+       "country": "CA",
+       "visits": 20
+      },
+      {
+       "country": "BE",
+       "visits": 10
+      },
+      {
+       "country": "NL",
+       "visits": 10
+      }
+     ],
+     "paths": [
+      {
+       "path": "/",
+       "pageviews": 200,
+       "visits": 200
+      },
+      {
+       "path": "/care-plan.html",
+       "pageviews": 40,
+       "visits": 30
+      },
+      {
+       "path": "/articles/does-pet-insurance-cover-vaccines.html",
+       "pageviews": 30,
+       "visits": 30
+      },
+      {
+       "path": "/pet-insurance-cruciate-ligament.html",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/recall-checker.html",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/compare.html",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/picks/digestive.html",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/picks/skin.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/dog-drinking-water.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/picks/joint.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/picks/dental.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/food-check.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/pet-insurance-cancer.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/early-warning-signs-dental-disease-dogs.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/cat-third-eyelid-visible-meaning.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/dog-vomiting-throwing-up-when-to-worry.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/picks/diet.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/pet-insurance-comparison-chart.html",
+       "pageviews": 10,
+       "visits": 10
+      }
+     ],
+     "tool_reach_pct": 57
+    },
+    "gocheckmymortgage.com": {
+     "channels": {
+      "direct": 100,
+      "search": 10
+     },
+     "referers": [
+      {
+       "host": "bing.com",
+       "visits": 10
+      }
+     ],
+     "countries": [
+      {
+       "country": "CN",
+       "visits": 100
+      },
+      {
+       "country": "US",
+       "visits": 10
+      }
+     ],
+     "paths": [
+      {
+       "path": "/",
+       "pageviews": 50,
+       "visits": 50
+      },
+      {
+       "path": "/articles/calculate-loan-to-value-ratio-pmi",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/pmi-cancellation-letter",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/servicer-check",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/lender-check",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/disclosure",
+       "pageviews": 10,
+       "visits": 10
+      }
+     ],
+     "tool_reach_pct": 55
+    },
+    "gocheckmyparents.com": {
+     "channels": {
+      "direct": 270,
+      "search": 20,
+      "referral": 10
+     },
+     "referers": [
+      {
+       "host": "google.com",
+       "visits": 20
+      },
+      {
+       "host": "aocr.org",
+       "visits": 10
+      }
+     ],
+     "countries": [
+      {
+       "country": "CN",
+       "visits": 190
+      },
+      {
+       "country": "US",
+       "visits": 90
+      },
+      {
+       "country": "NL",
+       "visits": 10
+      },
+      {
+       "country": "CA",
+       "visits": 10
+      }
+     ],
+     "paths": [
+      {
+       "path": "/",
+       "pageviews": 60,
+       "visits": 60
+      },
+      {
+       "path": "/facility-checker",
+       "pageviews": 30,
+       "visits": 30
+      },
+      {
+       "path": "/costs/georgia",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/home-care-checker",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/costs/connecticut",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/guides/adult-day-care-vs-in-home-care",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/hospice-checker",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/care-binder",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/how-to-pay-for-home-care",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/private-pay-vs-medicaid-in-a-nursing-home",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/five-year-medicaid-look-back-explained",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/how-does-long-term-care-insurance-work",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/costs/washington",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/privacy",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/home-health-care-vs-home-care",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/costs/oregon",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/costs/alabama",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/costs/north-dakota",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/costs/wisconsin",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/hospital-lookup",
+       "pageviews": 10,
+       "visits": 10
+      }
+     ],
+     "tool_reach_pct": 80
+    },
+    "gocheckmyestate.com": {
+     "channels": {
+      "direct": 110,
+      "search": 20
+     },
+     "referers": [
+      {
+       "host": "duckduckgo.com",
+       "visits": 10
+      },
+      {
+       "host": "bing.com",
+       "visits": 10
+      }
+     ],
+     "countries": [
+      {
+       "country": "CN",
+       "visits": 90
+      },
+      {
+       "country": "US",
+       "visits": 40
+      }
+     ],
+     "paths": [
+      {
+       "path": "/guides/is-a-handwritten-will-legally-valid.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/assessment",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/charity-check.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/how-we-make-money.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/how-our-recommendations-work.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/estate-checklist-new-parents.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/life-insurance-beneficiary-disputes-new-hampshire.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/life-insurance-beneficiary-disputes-kentucky.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/what-happens-without-a-will.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/terms.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/guides/life-insurance-beneficiary-disputes-pennsylvania.html",
+       "pageviews": 10,
+       "visits": 10
+      }
+     ],
+     "tool_reach_pct": 92
+    },
+    "gocheckmycrypto.com": {
+     "channels": {
+      "direct": 570,
+      "family": 0
+     },
+     "referers": [],
+     "countries": [
+      {
+       "country": "CN",
+       "visits": 310
+      },
+      {
+       "country": "US",
+       "visits": 130
+      },
+      {
+       "country": "FR",
+       "visits": 30
+      },
+      {
+       "country": "JP",
+       "visits": 20
+      },
+      {
+       "country": "HK",
+       "visits": 20
+      },
+      {
+       "country": "AM",
+       "visits": 20
+      },
+      {
+       "country": "SG",
+       "visits": 10
+      },
+      {
+       "country": "BR",
+       "visits": 10
+      }
+     ],
+     "paths": [
+      {
+       "path": "/",
+       "pageviews": 200,
+       "visits": 200
+      },
+      {
+       "path": "/pulse/posture",
+       "pageviews": 70,
+       "visits": 70
+      },
+      {
+       "path": "/pulse",
+       "pageviews": 40,
+       "visits": 10
+      },
+      {
+       "path": "/today/",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/articles/revolut-breach-exposes-customer-data-via-government-domain-trick-attackers-demand-10-000-btc",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/pulse/movers",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/circle-names-11-founding-validators-including-blackrock-dtcc-visa-mastercard-for-arc-blockchain",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/flows",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/coinbase-and-moov-launch-stablecoin-bridge-for-community-banks-economics-undisclosed",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/coins/xlm",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/coins/tusd",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/evening-brief-2026-11-12",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/coins/hype",
+       "pageviews": 10,
+       "visits": 0
+      },
+      {
+       "path": "/articles/senate-republicans-unveil-revised-clarity-act-on-september-10-with-cloture-vote-set-for-september-15",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/sec-crypto-custody-rewrite-enters-white-house-review-october-notice-planned",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/fake-staking-site-drains-8-5-million-in-xrp-from-dozens-of-investors-promising-easy-yield",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/deutsche-bank-nears-approval-for-institutional-crypto-custody-covering-bitcoin-ether-usdc-and-eurc",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/controversial-bitcoin-fork-bip-110-mines-two-blocks-then-stops",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/news",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/okx-and-nyse-parent-ice-file-for-24-7-tokenized-u-s-stock-trading",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/coins/inj",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/week-ahead-2026-09-07",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/evening-brief-2026-11-21",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/why/2026-12-05-starknet",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/mica-compliance-deadline-sparked-a-surge-in-regulator-impersonation-scams-across-the-eu",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/crypto-slides-monday-as-middle-east-tensions-and-profit-taking-weigh-on-markets",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/casino",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/ethereum-sets-december-2029-deadline-for-quantum-resistant-protocol",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/crypto-little-changed-as-u-s-launches-fresh-iran-strikes",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/how-we-make-money",
+       "pageviews": 10,
+       "visits": 0
+      }
+     ],
+     "tool_reach_pct": 66
+    },
+    "gocheckmysports.com": {
+     "channels": {
+      "direct": 800,
+      "search": 10,
+      "family": 0
+     },
+     "referers": [
+      {
+       "host": "m.baidu.com",
+       "visits": 10
+      }
+     ],
+     "countries": [
+      {
+       "country": "US",
+       "visits": 560
+      },
+      {
+       "country": "CN",
+       "visits": 140
+      },
+      {
+       "country": "SG",
+       "visits": 40
+      },
+      {
+       "country": "CA",
+       "visits": 20
+      },
+      {
+       "country": "MY",
+       "visits": 10
+      },
+      {
+       "country": "DE",
+       "visits": 10
+      },
+      {
+       "country": "BR",
+       "visits": 10
+      },
+      {
+       "country": "GB",
+       "visits": 10
+      }
+     ],
+     "paths": [
+      {
+       "path": "/fantasy/inactives",
+       "pageviews": 410,
+       "visits": 400
+      },
+      {
+       "path": "/",
+       "pageviews": 100,
+       "visits": 100
+      },
+      {
+       "path": "/games/401873155",
+       "pageviews": 20,
+       "visits": 10
+      },
+      {
+       "path": "/games/401873129",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/coverage/player-health-and-obituaries",
+       "pageviews": 20,
+       "visits": 20
+      },
+      {
+       "path": "/games/401873097",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/scores/2026-12-28",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/49ers-williams-active-for-week-5-returns-from-acl-recovery",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/games/401873139",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/fantasy/",
+       "pageviews": 10,
+       "visits": 0
+      },
+      {
+       "path": "/articles/afternoon-brief-2026-07-30",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/packers-lose-dt-javon-hargrave-to-season-ending-torn-achilles",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/games/401873108.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/privacy",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/snooker-s-2006-world-champion-dott-convicted-of-child-sexual-abuse",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/games/401873101.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/where-to-watch/nfl-2026-week-16",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/evening-brief-2026-09-03",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/games/401873140",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/scores/2026-12-10",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/wire.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/games/401873097.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/games/401873123.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/bears-score-59-points-in-season-2026-opener-fourth-most-in-franchise-history",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/games/401873144",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/games/401873102",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/about",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/games/401873096.html",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/articles/skinner-departs-manchester-united-women-after-five-years",
+       "pageviews": 10,
+       "visits": 10
+      },
+      {
+       "path": "/archive",
+       "pageviews": 10,
+       "visits": 10
+      }
+     ],
+     "tool_reach_pct": 88
     }
    }
   }
